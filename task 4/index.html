@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Stack Project - Task 4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section id="auth-section" class="container">
+        <div class="card">
+            <h2 id="auth-title">Login</h2>
+            <form id="auth-form">
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <button type="submit" class="btn-primary">Enter Dashboard</button>
+            </form>
+            <p onclick="toggleAuth()">Don't have an account? <span>Register</span></p>
+        </div>
+    </section>
+
+    <main id="main-dashboard" class="container hidden">
+        <header>
+            <h1>Project Dashboard</h1>
+            <button onclick="logout()" class="btn-outline">Logout</button>
+        </header>
+
+        <div class="grid-layout">
+            <div class="card">
+                <h3>Manage Records</h3>
+                <ul id="item-list">
+                    </ul>
+                <button onclick="addItem()" class="btn-primary">+ Add New Item</button>
+            </div>
+
+            <div class="card admin-only">
+                <h3>Admin Analytics</h3>
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <p>Active Users</p>
+                        <strong id="user-count">1,240</strong>
+                    </div>
+                    <div class="stat-box">
+                        <p>Orders/Day</p>
+                        <strong id="order-count">45</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
